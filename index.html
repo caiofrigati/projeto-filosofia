@@ -1,1 +1,169 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produtos Eudora</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+    margin: 0;
+    padding: 0;
+  }
+  header {
+    background-color: #ff4d94;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+  header h1 {
+    margin: 0;
+  }
+  .linha {
+    padding: 2rem 1rem;
+    max-width: 1200px;
+    margin: auto;
+  }
+  .linha h2 {
+    color: #ff4d94;
+    margin-bottom: 1rem;
+  }
+  .produtos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+  .produto {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: calc(33% - 1rem);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .produto img {
+    max-width: 100%;
+    border-radius: 8px;
+  }
+  .produto h3 {
+    margin: 0.5rem 0;
+    color: #333;
+  }
+  .produto p {
+    font-size: 0.9rem;
+    color: #555;
+  }
+  .produto ul {
+    padding-left: 1.2rem;
+  }
+  .produto a {
+    margin-top: auto;
+    display: inline-block;
+    background-color: #ff4d94;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 0.7rem 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+  .produto a:hover {
+    background-color: #e04384;
+  }
+  @media (max-width: 900px) {
+    .produto {
+      width: calc(50% - 1rem);
+    }
+  }
+  @media (max-width: 600px) {
+    .produto {
+      width: 100%;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Produtos Eudora</h1>
+  <p>Cuidados profissionais para cada tipo de cabelo</p>
+</header>
+
+<section class="linha">
+  <h2>Linha Siàge – Reconstrução e Brilho</h2>
+  <p>Tecnologia profissional para reconstrução e brilho intenso.</p>
+  <div class="produtos">
+    <div class="produto">
+      <img src="assets/shampoo-siage.jpg" alt="Shampoo Siàge Reconstrutor">
+      <h3>Shampoo Siàge Reconstrutor - R$ 49,90</h3>
+      <p>Tipo de cabelo: Danificados, quimicamente tratados ou com pontas duplas</p>
+      <ul>
+        <li>Reconstrução profunda com queratina vegetal</li>
+        <li>Recupera a fibra capilar sem pesar</li>
+        <li>Ação antioxidante que protege contra agressões externas</li>
+      </ul>
+      <a href="https://www.eudora.com.br/produto/shampoo-siage" target="_blank">Comprar</a>
+    </div>
+
+    <div class="produto">
+      <img src="assets/mascara-siage.jpg" alt="Máscara Capilar Siàge Nutrição Profunda">
+      <h3>Máscara Capilar Siàge Nutrição Profunda - R$ 69,90</h3>
+      <p>Tipo de cabelo: Todos os tipos, especialmente ressecados</p>
+      <ul>
+        <li>Nutrição intensiva com óleo de argan e manteiga de karité</li>
+        <li>Efeito antifrizz imediato</li>
+        <li>Uso semanal ou leave-in</li>
+      </ul>
+      <a href="https://www.eudora.com.br/produto/mascara-siage" target="_blank">Comprar</a>
+    </div>
+
+    <div class="produto">
+      <img src="assets/oleo-siage.jpg" alt="Óleo Capilar Siàge Brilho Extremo">
+      <h3>Óleo Capilar Siàge Brilho Extremo - R$ 79,90</h3>
+      <p>Tipo de cabelo: Opacos, sem brilho ou com química</p>
+      <ul>
+        <li>Selagem das cutículas para brilho espelhado</li>
+        <li>Proteção térmica até 230°C</li>
+        <li>Toque seco e não oleoso</li>
+      </ul>
+      <a href="https://www.eudora.com.br/produto/oleo-siage" target="_blank">Comprar</a>
+    </div>
+  </div>
+</section>
+
+<section class="linha">
+  <h2>Linha Mi.Amore – Hidratação e Perfume</h2>
+  <p>Hidratação e cuidado diário com fragrâncias marcantes.</p>
+  <div class="produtos">
+    <div class="produto">
+      <img src="assets/condicionador-miamore.jpg" alt="Condicionador Mi.Amore Hidratação Intensa">
+      <h3>Condicionador Mi.Amore Hidratação Intensa - R$ 54,90</h3>
+      <p>Tipo de cabelo: Secos, ressecados ou com frizz</p>
+      <ul>
+        <li>Hidratação prolongada com manteiga de cacau</li>
+        <li>Desliza e desembaraça sem tirar o volume</li>
+        <li>Fragrância envolvente que permanece nos fios</li>
+      </ul>
+      <a href="https://www.eudora.com.br/produto/condicionador-miamore" target="_blank">Comprar</a>
+    </div>
+
+    <div class="produto">
+      <img src="assets/leavein-miamore.jpg" alt="Leave-in Mi.Amore Cachos Definidos">
+      <h3>Leave-in Mi.Amore Cachos Definidos - R$ 59,90</h3>
+      <p>Tipo de cabelo: Cacheados e crespos</p>
+      <ul>
+        <li>Define os cachos sem deixar duro</li>
+        <li>Controle de volume e frizz por até 48h</li>
+        <li>Fórmula com gel de linhaça e manteiga de cupuaçu</li>
+      </ul>
+      <a href="https://www.eudora.com.br/produto/leavein-miamore" target="_blank">Comprar</a>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
